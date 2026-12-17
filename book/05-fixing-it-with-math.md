@@ -148,4 +148,4 @@ So... is autonomy solved? Not quite. There's a bet the researcher believes but *
 
 ---
 
-*Sources for this chapter: **Paper 3, The Modality Paradox** ([Zenodo](https://zenodo.org/records/20364204)), which introduces the math-based stopping score as **Cognitive Yield (Ω)** and tests it with a math-prompt study. The full formula and the four-action engine (including the ESCALATE logbook line above) are implemented in the sibling `aeos-lab` project, where Ω is being built into a complete self-running system.*
+*Sources for this chapter: **Paper 3, The Modality Paradox** ([Zenodo](https://zenodo.org/records/21534310)), which introduces the math-based stopping score as **Cognitive Yield (Ω)** and tests it with a math-prompt study. The full formula and the four-action engine (including the ESCALATE logbook line above) are implemented in the sibling `aeos-lab` project, where Ω is being built into a complete self-running system.*

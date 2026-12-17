@@ -7,7 +7,7 @@ authors:
 title: "AITL & AEOS: Autonomous Empirical Optimization System — Research Repository"
 version: 2.1.0
 date-released: 2026-05-24
-url: "https://github.com/m4vic/AEOS"
+url: "https://github.com/m4vic/Autopilot-zero-to-hero"
 keywords:
   - autonomous-agents
   - llm-evaluation
@@ -25,7 +25,7 @@ preferred-citation:
       affiliation: "Neuralchemy Labs"
   title: "The Autonomous Sunk-Cost Fallacy: Stopping Failures and Meta-Reasoning in LLMs Deployed within AEOS"
   year: 2026
-  url: "https://zenodo.org/records/19846960"
+  url: "https://zenodo.org/records/21535645"
 references:
   - type: article
     title: "AI In The Loop (AITL): A Systems Taxonomy for Closed-Loop Autonomous Evaluation"
@@ -33,10 +33,11 @@ references:
       - family-names: "Jajoo"
         given-names: "Sanskar"
     year: 2026
-    url: "https://zenodo.org/records/19551173"
+    url: "https://zenodo.org/records/21535728"
   - type: article
     title: "The Modality Paradox in Autonomous LLM Engineering"
     authors:
       - family-names: "Jajoo"
         given-names: "Sanskar"
     year: 2026
+    url: "https://zenodo.org/records/21534310"

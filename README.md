@@ -2,111 +2,168 @@
 
 # Autopilot: Zero to Hero
 
-### Research on why autonomous AI agents don't know when to stop, and three engineered fixes.
+### Build AI agents that run on their own. Then find out why they can't stop.
 
-[![Paper 1: AITL Taxonomy](https://img.shields.io/badge/Paper_1-AITL_Taxonomy-red?logo=read-the-docs&logoColor=white)](https://zenodo.org/records/21535728)
-[![Paper 2: Sunk-Cost Fallacy](https://img.shields.io/badge/Paper_2-Sunk_Cost_Fallacy-green?logo=read-the-docs&logoColor=white)](https://zenodo.org/records/21535645)
-[![Paper 3: Modality Paradox](https://img.shields.io/badge/Paper_3-Modality_Paradox-blue?logo=read-the-docs&logoColor=white)](https://zenodo.org/records/21534310)
-[![artifact: Page](https://img.shields.io/badge/artifact-yellow?logo=read-the-docs&logoColor=white)](https://claude.ai/code/artifact/4413a456-27c6-4791-9a14-199675072d76)
+A free course, a short book, and three research papers, all in one repo.
 
+[**Watch the course**](https://www.youtube.com/playlist?list=PLSZTCcoNvltk3vLurx2nR2KK43HeXyuG_) ·
+[**Read the book**](book/00-start-here.md) ·
+[**Run the code**](#run-it-yourself) ·
+[**See the papers**](#the-papers)
 
-Youtube playlist- https://youtube.com/playlist?list=PLSZTCcoNvltk3vLurx2nR2KK43HeXyuG_&si=MCp2mLyI4l5Ilcm3
 </div>
 
----
+## ▶ The course, video by video
 
-## Repository map
+Six videos, about two and a half hours. Each one has a matching chapter in the book.
 
-```text
-Autopilot-Zero-to-Hero/
-|
-|-- paper/                         THE SCIENTIFIC MANUSCRIPTS
-|   |-- paper1_taxonomy/               Paper 1 source, PDF, figures
-|   |-- paper2_sunk_cost/              Paper 2 source, PDF, figures
-|   `-- paper3_modality_paradox/       Paper 3 source, PDF, figures
-|
-|-- experiments/                   RUNNABLE LOOP CODE
-|   |-- aitl_blind_nas/                Paper 1's proof of concept (agent, trainer, runner)
-|   `-- modality_paradox/              Paper 3's team-loop experiment design and results
-|
-|-- aeos_sunk_cost/                RUNNABLE LOOP CODE
-|   |-- runner.py                      the single-agent baseline (Paper 2)
-|   |-- runner_critic.py               the two-agent reviewer/coder loop (Paper 3)
-|   |-- runner_boundless.py            the extended-horizon sunk-cost study
-|   `-- questionbook.md                every research question behind the experiments
-|
-|-- docs/                          FORMAL DEFINITIONS
-|   |-- AITL-DEFINITION.md
-|   |-- AITL-VS-HITL.md
-|   `-- DESIGN-PRINCIPLES.md
-|
-|-- book/                          THE NARRATIVE FIELD GUIDE (same research, plain language)
-|   |-- 00-start-here.md
-|   |-- 01-what-is-a-loop.md
-|   |-- 02-build-your-first-loop.md
-|   |-- 03-the-stopping-problem.md
-|   |-- 04-fixing-it-with-teams.md
-|   |-- 05-fixing-it-with-math.md
-|   |-- 06-whats-next.md
-|   `-- glossary.md
-|
-|-- CITATION.cff                   how to cite this work
-`-- LICENSE
+<table>
+<tr>
+  <td width="270"><a href="https://youtu.be/LgyVbuuXAiM"><img src="assets/thumbs/intro.jpg" width="260" alt="Intro. Start here"></a></td>
+  <td><b>Intro. Start here</b> · 5 min<br>What the course covers, and what you need before you begin.<br><a href="https://youtu.be/LgyVbuuXAiM">▶ Watch</a> · <a href="book/00-start-here.md">📖 Read: Start here</a></td>
+</tr>
+<tr>
+  <td width="270"><a href="https://youtu.be/8DXtpHkFpwo"><img src="assets/thumbs/part1.jpg" width="260" alt="Part 1. What is an autonomous loop?"></a></td>
+  <td><b>Part 1. What is an autonomous loop?</b> · 9 min<br>A plain loop, an agentic loop, and an autonomous loop: what makes each one different, and what changes when no human is in the seat.<br><a href="https://youtu.be/8DXtpHkFpwo">▶ Watch</a> · <a href="book/01-what-is-a-loop.md">📖 Read: What is a loop?</a></td>
+</tr>
+<tr>
+  <td width="270"><a href="https://youtu.be/Uc52Y8EE2Hk"><img src="assets/thumbs/part2.jpg" width="260" alt="Part 2. Build your first autonomous agent"></a></td>
+  <td><b>Part 2. Build your first autonomous agent</b> · 21 min<br>Try, evaluate, improve, retry. The AI writes code, the code runs, the score goes back to the AI, and it tries again.<br><a href="https://youtu.be/Uc52Y8EE2Hk">▶ Watch</a> · <a href="book/02-build-your-first-loop.md">📖 Read: Build your first loop</a></td>
+</tr>
+<tr>
+  <td width="270"><a href="https://youtu.be/Tz6HSeJ2U_g"><img src="assets/thumbs/part3.jpg" width="260" alt="Part 3. AI can't satisfy itself"></a></td>
+  <td><b>Part 3. AI can't satisfy itself</b> · 20 min<br>The agent finds its best answer and keeps going anyway. Why that happens, and why a second agent is the way out.<br><a href="https://youtu.be/Tz6HSeJ2U_g">▶ Watch</a> · <a href="book/03-the-stopping-problem.md">📖 Read: The stopping problem</a></td>
+</tr>
+<tr>
+  <td width="270"><a href="https://youtu.be/TTtIi-s8DRw"><img src="assets/thumbs/part4.jpg" width="260" alt="Part 4. Dual agents and the Omega gate"></a></td>
+  <td><b>Part 4. Dual agents and the Omega gate</b> · 39 min<br>A coder writes the code. A reviewer watches the results and holds the STOP key. The Omega gate turns that decision into a number.<br><a href="https://youtu.be/TTtIi-s8DRw">▶ Watch</a> · <a href="book/04-fixing-it-with-teams.md">📖 Read: Fixing it with teams</a></td>
+</tr>
+<tr>
+  <td width="270"><a href="https://youtu.be/awCtmxosoEU"><img src="assets/thumbs/part5.jpg" width="260" alt="Part 5. Fixing it with math"></a></td>
+  <td><b>Part 5. Fixing it with math</b> · 55 min<br>AI can't stop itself, so make it prove its progress with mathematical prompting, in loops with two and three agents.<br><a href="https://youtu.be/awCtmxosoEU">▶ Watch</a> · <a href="book/05-fixing-it-with-math.md">📖 Read: Fixing it with math</a></td>
+</tr>
+</table>
+
+After the videos, read [What's next](book/06-whats-next.md) for open questions and an experiment you can run yourself. The [glossary](book/glossary.md) explains every term in plain words.
+
+**What you need:** basic Python. You don't need a paid API key, because the main experiments also run on free local models through [Ollama](https://ollama.com).
+
+Prefer one page? The whole story is also a [single-page field guide](https://claude.ai/code/artifact/4413a456-27c6-4791-9a14-199675072d76).
+
+## The idea
+
+Ask a person to draw an apple and stop when they are happy with it. They draw it five or six times, and stop.
+
+Ask an AI the same thing, and it often keeps drawing. It can pass its own best apple and never notice.
+
+This course is about that gap. You build an AI loop from zero, watch it fail to stop, and then fix it in two different ways.
+
+```mermaid
+flowchart LR
+    A[AI writes code] --> B[Code runs]
+    B --> C[Score comes back]
+    C --> D{Good enough?}
+    D -- "keep going" --> A
+    D -- "STOP" --> E[Done]
 ```
 
-*(An `archive/` folder with legacy drafts is kept locally only, it's excluded from GitHub via `.gitignore`.)*
+The hard part is the diamond. No human answers that question. The AI has to.
 
-## What this is
+## What we found
 
-A three-paper research series on **autonomous agent stopping behavior**: what happens when you strip an AI agent of every hardcoded exit condition, give it nothing but its own results, and ask whether it can decide, on its own, that a task is finished.
+**1. One agent, left alone, often does not know it is done.** Two agents got the same task:
 
-Across 13 models and 132 runs, the finding holds up: almost none of them can. Left alone in a loop, an agent will grind past its own best result indefinitely, a failure mode we formalize as the **Autonomous Sunk-Cost Fallacy**. The three papers here build, test, and measure two working fixes for it: an asymmetric Reviewer/Coder architecture, and a self-scoring stop function (Cognitive Yield, Ω).
+| | Best score | What happened next |
+|---|:---:|---|
+| Qwen2.5-Coder 7B, local and free | 80.65% | Stopped by itself after 9 rounds |
+| GPT-4o-mini, about $1 in API calls | 80.90%, at round 8 | Ran 28 more rounds, never said STOP, and was shut down at round 36 |
 
-| | |
-|---|---|
-| **Paper 1** | AITL Taxonomy, the framework and the first proof of concept ([Zenodo](https://zenodo.org/records/19551173)) |
-| **Paper 2** | AI In The Loop: The Autonomous Sunk-Cost Fallacy, the stopping problem measured across 13 models ([Zenodo](https://zenodo.org/records/19846960)) |
-| **Paper 3** | AI In The Loop: The Modality Paradox, the Reviewer/Coder fix, its cross-modality twist, and the Cognitive Yield stopping function ([Zenodo](https://zenodo.org/records/20364204)) |
+Nearly the same score. Only one of them knew it was finished. We call the other behaviour the **Autonomous Sunk-Cost Fallacy**.
 
-All experimental code, datasets, and figures are in this repository. See [`CITATION.cff`](CITATION.cff) for formal citation records.
+**2. A second agent helps.** One AI writes the code. Another only reviews the results and decides when to stop. On table data:
 
-## Read the full story
+| | Accuracy | Time | Sunk-cost episodes per run |
+|---|:---:|:---:|:---:|
+| Best single agent | 94.92% | 3,432 s | 8.7 |
+| Best two-agent team | 93.73% | 330 s | 0 |
 
-The research is also written up as a narrative field guide, no PhD required, that walks through the same findings from first principles: what an autonomous loop is, why it breaks, and how each fix works, with the real numbers from the papers throughout.
+About 1 point less accuracy, for about a tenth of the time.
 
-**[Read it here](https://claude.ai/code/artifact/4413a456-27c6-4791-9a14-199675072d76)**, one page, built to share directly, nothing to install or clone.
+**3. Math helps too.** Give the reviewer a number instead of a feeling. Omega (Ω) scores the last five valid attempts on quality, progress, and waste, then the reviewer picks: continue, stop, pivot, or escalate. With it, 35 of 36 runs stopped on the reviewer's decision.
 
-The same content also exists as Markdown chapters in this repo under [`book/`](book/00-start-here.md). Use that version if you'd rather read it natively on GitHub, edit it, or keep it offline with a clone; the linked page above is the same story, just formatted for sharing outside GitHub.
+### Where it does not work
+
+- **The team lost on text data.** It scored 81.16%, against 89.88% for the best single model. Text often needs several flat rounds before a jump, and the reviewer stops too early.
+- **Not every model has the problem.** Newer code-tuned models, such as Qwen2.5-Coder, usually stop properly by themselves.
+- **The best team depends on the data.** One of the least efficient pairs on tables was the top performer on images. Paper 3 calls this the Modality Paradox.
+- **The wide model comparison in Paper 2 is exploratory.** Much of it is one run per model, so treat the ranking as a hint, not a final answer.
 
 ## Run it yourself
 
-Copy `.env.example` to `.env` in a code folder and add your LLM API keys, or point it at a free local model, see the file headers.
+> [!WARNING]
+> These loops run code written by an AI, directly on your machine. There is a time limit, but **no real sandbox**. Use a virtual machine, a container, or a computer with nothing important on it.
+
+**Free, with a local model.** Install [Ollama](https://ollama.com), then:
 
 ```bash
-# Paper 1's proof of concept: a single blind autonomous loop
-cd experiments/aitl_blind_nas && python runner.py
+git clone https://github.com/m4vic/Autopilot-zero-to-hero.git
+cd Autopilot-zero-to-hero/aeos_sunk_cost
+pip install -r requirements.txt
 
-# Paper 2: the single-agent sunk-cost study
-cd aeos_sunk_cost && python runner.py
-
-# Paper 3: the two-agent (reviewer + coder) fix
-cd aeos_sunk_cost && python runner_critic.py
+ollama pull qwen2.5-coder:7b
+python runner.py --backend ollama --model qwen2.5-coder:7b
 ```
 
-## The core finding, in one line
+In this normal mode, the script stops an agent that gets 15 rounds with no improvement. To see whether the AI can stop by itself, add `--boundless`.
 
-> Autonomy is not the default state of an AI in a loop. Left alone, an agent cannot decide it's "done", and knowing when to stop turns out to be the hardest part of making it autonomous.
+**Two agents, a reviewer and a coder:**
 
-The math-based fix (Cognitive Yield, Ω) from Paper 3 is being built into a full self-running meta-orchestrator in the sibling `aeos-lab` project, the active, unpublished frontier past these three papers.
+```bash
+ollama pull qwen2.5-coder:14b
+ollama pull deepseek-coder-v2:16b
+python runner_critic.py --reviewer ollama/qwen2.5-coder:14b --coder ollama/deepseek-coder-v2:16b --dataset tabular
+```
 
-> **Where things live:** GitHub hosts the runnable code, data, and the field guide. Zenodo hosts the permanent, citable preprint PDFs. Use the records in [`CITATION.cff`](CITATION.cff) for formal citations.
+This is the best pair from the table above. Both are large models, so pick smaller ones if your GPU struggles.
 
----
+**With a paid API.** Set `OPENAI_API_KEY`, `ANTHROPIC_API_KEY`, or `GEMINI_API_KEY`, then change the backend and model:
 
-<div align="center">
+```bash
+python runner.py --backend openai --model gpt-4o-mini
+```
 
-*Neuralchemy Labs Research Series*
+Watch your spending. A run can go on for many rounds. You can press Ctrl+C at any time.
 
-**New here? [Read the field guide](https://claude.ai/code/artifact/4413a456-27c6-4791-9a14-199675072d76)**
+| Option | What it does |
+|---|---|
+| `--dataset tabular`, `text` or `vision` | Choose the kind of data |
+| `--samples 10000` | How many samples to use |
+| `--boundless` | The real stopping test (`runner.py` only). Nothing pushes or stops a stuck agent until round 100 |
 
-</div>
+The first, simplest loop from Paper 1 is in [`experiments/aitl_blind_nas/`](experiments/aitl_blind_nas/). It uses OpenAI by default; its README covers the setup.
+
+## The papers
+
+| | Paper | Question |
+|:---:|---|---|
+| 1 | [AI In The Loop: a taxonomy](https://zenodo.org/records/21535728) | What is an AI loop with no human in it? |
+| 2 | [The Autonomous Sunk-Cost Fallacy](https://zenodo.org/records/21535645) | Do agents know when to stop? Tested on 13 models. |
+| 3 | [The Modality Paradox](https://zenodo.org/records/21534310) | Does a second agent fix it? Tested over 132 runs, plus 36 for the math version. |
+
+These are preprints on Zenodo. To cite them, use [`CITATION.cff`](CITATION.cff) or the "Cite this repository" button on GitHub.
+
+## What is in this repo
+
+| Folder | What is inside |
+|---|---|
+| [`book/`](book/) | The course in writing, in plain language |
+| [`aeos_sunk_cost/`](aeos_sunk_cost/) | Code for Papers 2 and 3: one agent, two agents, long runs |
+| [`experiments/`](experiments/) | The first loop from Paper 1, and the design of the Paper 3 experiment |
+| [`docs/`](docs/) | Formal definitions and design principles |
+| [`paper/`](paper/) | Paper sources, PDFs, and figures |
+
+## More from Neuralchemy
+
+This course is about agents that can't stop. The next one is about agents that can be attacked: [**Hands-On AI Security**](https://github.com/m4vic/Hands-On-Ai-Security).
+
+Made by [Sanskar Jajoo](https://github.com/m4vic). Code under the [MIT License](LICENSE). If the course helped you, a star helps other people find it.

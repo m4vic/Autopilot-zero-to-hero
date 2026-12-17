@@ -2,7 +2,7 @@
 
 > **New here?** This is the code behind **[Chapter 3 · The Stopping Problem](../book/03-the-stopping-problem.md)** of the beginner field guide, the study where an AI alone in a loop *can't satisfy itself*. Read that first for the story, then run the loops here. The scroll-down "Core System Prompts" section shows exactly how the Reviewer/Coder roles from **[Chapter 4](../book/04-fixing-it-with-teams.md)** are assigned.
 
-[![Zenodo research paper ](https://img.shields.io/badge/Research-paper-red?logo=google-chrome)](https://zenodo.org/records/19846960)
+[![Zenodo research paper ](https://img.shields.io/badge/Research-paper-red?logo=google-chrome)](https://zenodo.org/records/21535645)
 [![GitHub](https://img.shields.io/badge/GitHub-m4vic%2FAEOS-blue?logo=github)](https://github.com/m4vic/AEOS)
 [![Website](https://img.shields.io/badge/Website-neuralchemy.in-blue?logo=google-chrome)](https://www.neuralchemy.in/)
 

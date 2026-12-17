@@ -116,7 +116,7 @@ That's the whole journey, from zero to the frontier. The pencil is in your hand 
 ## Keep going
 
 - **Read the real papers**, the rigorous versions of everything here:
- [Paper 1 · Taxonomy](https://zenodo.org/records/19551173) · [Paper 2 · Sunk-Cost](https://zenodo.org/records/19846960) · [Paper 3 · Modality Paradox](https://zenodo.org/records/20364204) *(includes the Cognitive Yield / Ω fix)*
+ [Paper 1 · Taxonomy](https://zenodo.org/records/21535728) · [Paper 2 · Sunk-Cost](https://zenodo.org/records/21535645) · [Paper 3 · Modality Paradox](https://zenodo.org/records/21534310) *(includes the Cognitive Yield / Ω fix)*
 - **Run the code**, [`experiments/`](../experiments/) and [`aeos_sunk_cost/`](../aeos_sunk_cost/) hold every loop in this book.
 - **See the frontier**, the sibling `aeos-lab` project is where Omega and the Lab Director are being built right now.
 - **Confused by a word?** Everything is defined in the [Glossary](glossary.md).

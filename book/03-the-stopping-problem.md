@@ -128,4 +128,4 @@ So we stop relying on one mind. In the next chapter, we bring in a **second** on
 
 ---
 
-*Sources for this chapter: [Paper 1 (AITL Taxonomy)](https://zenodo.org/records/19551173), the two-agent experiment and the F6 "Sunk-Cost Continuation" failure mode; [Paper 2 (The Autonomous Sunk-Cost Fallacy)](https://zenodo.org/records/19846960), the 13-model sweep and every per-model number above. All accuracy figures are from real runs; the broad leaderboard uses single runs, while the core stopping-behavior claims were repeated 2-3 times. See the code in [`aeos_sunk_cost/`](../aeos_sunk_cost/).*
+*Sources for this chapter: [Paper 1 (AITL Taxonomy)](https://zenodo.org/records/21535728), the two-agent experiment and the F6 "Sunk-Cost Continuation" failure mode; [Paper 2 (The Autonomous Sunk-Cost Fallacy)](https://zenodo.org/records/21535645), the 13-model sweep and every per-model number above. All accuracy figures are from real runs; the broad leaderboard uses single runs, while the core stopping-behavior claims were repeated 2-3 times. See the code in [`aeos_sunk_cost/`](../aeos_sunk_cost/).*
